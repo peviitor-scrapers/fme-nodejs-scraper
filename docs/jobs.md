@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. PITEŞTI, NR.7, PARTER. ETAJ 1.2.3.4 |
 | Website | [https://www.fme.ro](https://www.fme.ro) |
 | Careers | [https://apply.workable.com/fme-romania/](https://apply.workable.com/fme-romania/) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
 ## Current Job Listings (4)
 
-_Generated: 2026-12-09T20:11:29.826Z_
+_Generated: 2026-12-10T22:08:20.424Z_
 
 ### Senior Data Migration & ETL Engineer
 
