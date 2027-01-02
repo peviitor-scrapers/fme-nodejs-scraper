@@ -7,14 +7,14 @@
 | CIF | 17769115 |
 | Brand | FME Romania |
 | Status | activ |
-| Location | Cluj-Napoca |
+| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. PITEŞTI, NR.7, PARTER. ETAJ 1.2.3.4 |
 | Website | [https://www.fme.ro](https://www.fme.ro) |
 | Careers | [https://apply.workable.com/fme-romania/](https://apply.workable.com/fme-romania/) |
-| Last Scraped | 2027-01-01 |
+| Last Scraped | 2027-01-02 |
 
 ## Current Job Listings (4)
 
-_Generated: 2027-01-01T14:41:00.284Z_
+_Generated: 2027-01-02T13:14:07.326Z_
 
 ### Senior Data Migration & ETL Engineer
 
